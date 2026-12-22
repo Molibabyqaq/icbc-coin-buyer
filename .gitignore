@@ -1,0 +1,8 @@
+# 忽略本地个人配置（含姓名/身份证/手机号敏感信息）与运行环境缓存
+user_settings.json
+**/user_settings.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
